@@ -1,0 +1,1312 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>王蕾淇 · 市场营销作品集</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700;900&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  :root {
+    --ink: #475158;
+    --ink-deep: #2e373e;
+    --ink-light: #6b7a82;
+    --cinnabar: #b85542;
+    --cinnabar-light: #cc6e5a;
+    --paper: #f5efe2;
+    --paper-warm: #ede5d2;
+    --paper-card: #fbf6ed;
+    --paper-dark: #e8dfd0;
+    --ink-text: #475158;
+    --ink-sub: #758389;
+    --ink-faded: #a0abb0;
+    --tea: #8a7d5e;
+    --sage: #8a9a82;
+  }
+  body {
+    font-family: "Noto Serif SC", "Songti SC", "SimSun", serif;
+    color: var(--ink-text);
+    background: linear-gradient(180deg, #f6f0e3 0%, #f0e8d6 30%, #f4eee1 70%, #f0e8d6 100%);
+    line-height: 1.8;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+  /* 宣纸纹理 */
+  body::after {
+    content: "";
+    position: fixed; inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.28 0 0 0 0 0.33 0 0 0 0 0.35 0 0 0 0.035 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    pointer-events: none; z-index: 0;
+    opacity: 0.5;
+    mix-blend-mode: multiply;
+  }
+
+  /* ============== 导航 ============== */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0;
+    z-index: 100;
+    background: rgba(245, 239, 226, 0.92);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(71, 81, 88, 0.12);
+  }
+  .nav-inner {
+    max-width: 1100px; margin: 0 auto;
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 14px 40px;
+  }
+  .nav-brand {
+    font-size: 17px; font-weight: 700;
+    color: var(--ink);
+    letter-spacing: 2px;
+  }
+  .nav-brand .seal {
+    display: inline-block;
+    width: 26px; height: 26px;
+    background: var(--cinnabar);
+    color: var(--paper);
+    font-size: 13px;
+    text-align: center; line-height: 26px;
+    border-radius: 3px;
+    margin-right: 8px;
+    vertical-align: middle;
+  }
+  .nav-links { display: flex; gap: 4px; }
+  .nav-links a {
+    color: var(--ink-sub);
+    text-decoration: none;
+    font-size: 13px; font-weight: 500;
+    padding: 6px 14px;
+    border-radius: 2px;
+    transition: all 0.25s;
+    font-family: "Noto Sans SC", sans-serif;
+  }
+  .nav-links a:hover {
+    color: var(--ink);
+    background: rgba(71, 81, 88, 0.06);
+  }
+
+  /* ============== Hero ============== */
+  .hero {
+    min-height: 90vh;
+    padding: 120px 40px 60px;
+    display: flex; align-items: center; justify-content: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero-bg {
+    position: absolute; bottom: 0; left: 0; right: 0;
+    width: 100%; height: 320px;
+    opacity: 0.1;
+    z-index: 0;
+  }
+  .hero-bg svg { width: 100%; height: 100%; }
+  .hero-mist {
+    position: absolute; bottom: 0; left: 0; right: 0;
+    height: 200px;
+    background: linear-gradient(180deg, transparent, rgba(245,239,226,0.6));
+    z-index: 1;
+    pointer-events: none;
+  }
+  .hero-inner {
+    max-width: 760px; width: 100%;
+    position: relative; z-index: 2;
+    text-align: center;
+  }
+  .hero-seal {
+    width: 56px; height: 56px;
+    margin: 0 auto 28px;
+    background: var(--cinnabar);
+    color: var(--paper);
+    font-size: 24px; font-weight: 700;
+    display: flex; align-items: center; justify-content: center;
+    border-radius: 5px;
+    box-shadow: 0 4px 16px rgba(184, 85, 66, 0.2);
+    transform: rotate(-3deg);
+  }
+  .hero-eyebrow {
+    font-size: 12px;
+    color: var(--ink-faded);
+    letter-spacing: 6px;
+    margin-bottom: 20px;
+    font-family: "Noto Sans SC", sans-serif;
+    font-weight: 500;
+  }
+  .hero-eyebrow::before, .hero-eyebrow::after {
+    content: "——";
+    margin: 0 12px;
+    opacity: 0.4;
+  }
+  .hero h1 {
+    font-size: clamp(38px, 5.5vw, 60px);
+    font-weight: 900;
+    line-height: 1.2;
+    color: var(--ink);
+    margin-bottom: 24px;
+    letter-spacing: 2px;
+  }
+  .hero h1 .accent { color: var(--cinnabar); }
+  .hero-sub {
+    font-size: 15px;
+    color: var(--ink-sub);
+    max-width: 520px;
+    margin: 0 auto 36px;
+    line-height: 2;
+    font-family: "Noto Sans SC", sans-serif;
+  }
+  .hero-sub b { color: var(--ink); font-weight: 700; }
+
+  /* ============== 数据看板 ============== */
+  .kpi {
+    background:
+      radial-gradient(ellipse at 25% 20%, rgba(138,125,94,0.12), transparent 60%),
+      radial-gradient(ellipse at 75% 80%, rgba(184,85,66,0.06), transparent 55%),
+      linear-gradient(135deg, #475158 0%, #2e373e 100%);
+    color: var(--paper);
+    padding: 56px 40px;
+    position: relative;
+    overflow: hidden;
+  }
+  .kpi::before {
+    content: "";
+    position: absolute; top: 0; left: 0; right: 0; height: 3px;
+    background: var(--cinnabar);
+  }
+  .kpi-grid {
+    max-width: 1000px; margin: 0 auto;
+    display: grid; grid-template-columns: repeat(4, 1fr);
+    gap: 0;
+  }
+  .kpi-item {
+    text-align: center;
+    padding: 12px 24px;
+    border-right: 1px solid rgba(245, 239, 226, 0.12);
+  }
+  .kpi-item:last-child { border-right: none; }
+  .kpi-num {
+    font-size: 46px; font-weight: 900;
+    line-height: 1;
+    color: var(--paper);
+    font-family: "Noto Serif SC", serif;
+  }
+  .kpi-num .suffix { font-size: 20px; opacity: 0.7; }
+  .kpi-label {
+    font-size: 12px;
+    color: rgba(245, 239, 226, 0.55);
+    margin-top: 10px;
+    letter-spacing: 1px;
+    font-family: "Noto Sans SC", sans-serif;
+  }
+
+  /* ============== 笔触分割线 ============== */
+  .brush-divider {
+    text-align: center;
+    padding: 20px 0;
+    opacity: 0.25;
+  }
+  .brush-divider svg { width: 160px; height: 16px; }
+
+  /* ============== 通用区段 ============== */
+  section { padding: 80px 40px; position: relative; }
+  .container { max-width: 1000px; margin: 0 auto; }
+  .section-head {
+    text-align: center;
+    margin-bottom: 50px;
+  }
+  .section-num {
+    display: inline-block;
+    font-size: 13px;
+    color: var(--cinnabar);
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+    font-family: "Noto Serif SC", serif;
+    font-weight: 600;
+  }
+  .section-title {
+    font-size: clamp(28px, 3.8vw, 36px);
+    font-weight: 700;
+    color: var(--ink);
+    margin-bottom: 14px;
+    letter-spacing: 2px;
+  }
+  .section-title .seal-dot {
+    display: inline-block;
+    width: 7px; height: 7px;
+    background: var(--cinnabar);
+    border-radius: 50%;
+    margin: 0 8px 4px;
+    vertical-align: middle;
+  }
+  .section-desc {
+    font-size: 14px;
+    color: var(--ink-sub);
+    max-width: 540px;
+    margin: 0 auto;
+    line-height: 2;
+    font-family: "Noto Sans SC", sans-serif;
+  }
+
+  /* ============== 营销策划 ============== */
+  .strategy-card {
+    background: var(--paper-card);
+    border: 1px solid rgba(71, 81, 88, 0.1);
+    border-radius: 3px;
+    overflow: hidden;
+    display: grid; grid-template-columns: 1fr 1fr;
+  }
+  .strategy-left {
+    padding: 44px;
+    border-right: 1px solid rgba(71, 81, 88, 0.07);
+  }
+  .strategy-label {
+    display: inline-block;
+    background: var(--cinnabar);
+    color: var(--paper);
+    font-size: 11px; font-weight: 700;
+    padding: 4px 12px;
+    border-radius: 2px;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+    font-family: "Noto Sans SC", sans-serif;
+  }
+  .strategy-title {
+    font-size: 34px; font-weight: 700;
+    color: var(--ink);
+    margin-bottom: 8px;
+    letter-spacing: 4px;
+  }
+  .strategy-role {
+    font-size: 13px;
+    color: var(--cinnabar);
+    margin-bottom: 22px;
+    font-family: "Noto Sans SC", sans-serif;
+    font-weight: 500;
+  }
+  .strategy-desc {
+    color: var(--ink-sub);
+    font-size: 14px;
+    margin-bottom: 26px;
+    line-height: 2;
+    font-family: "Noto Sans SC", sans-serif;
+  }
+  .strategy-list {
+    list-style: none;
+    display: flex; flex-direction: column; gap: 12px;
+  }
+  .strategy-list li {
+    display: flex; gap: 12px;
+    color: var(--ink-sub);
+    font-size: 14px;
+    line-height: 1.8;
+    font-family: "Noto Sans SC", sans-serif;
+  }
+  .strategy-list li::before {
+    content: "◆";
+    color: var(--cinnabar);
+    font-size: 9px;
+    flex-shrink: 0;
+    margin-top: 7px;
+  }
+  .strategy-right {
+    background:
+      radial-gradient(ellipse at 70% 25%, rgba(138,125,94,0.12), transparent 60%),
+      radial-gradient(ellipse at 30% 75%, rgba(184,85,66,0.05), transparent 55%),
+      linear-gradient(160deg, #475158, #2e373e);
+    padding: 44px;
+    color: var(--paper);
+    display: flex; flex-direction: column; justify-content: space-between;
+    position: relative;
+    overflow: hidden;
+  }
+  .strategy-right::after {
+    content: "";
+    position: absolute; bottom: -40px; right: -40px;
+    width: 200px; height: 200px;
+    background: radial-gradient(circle, rgba(184, 85, 66, 0.12), transparent 70%);
+  }
+  .sr-eyebrow {
+    font-size: 12px;
+    letter-spacing: 4px;
+    opacity: 0.5;
+    font-family: "Noto Sans SC", sans-serif;
+  }
+  .sr-name {
+    font-size: 42px; font-weight: 700;
+    letter-spacing: 8px;
+    margin-top: 12px;
+    line-height: 1.2;
+  }
+  .sr-sub {
+    font-size: 14px;
+    margin-top: 12px;
+    opacity: 0.75;
+    line-height: 2;
+    font-family: "Noto Sans SC", sans-serif;
+  }
+  .sr-stats {
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 14px; margin-top: 28px;
+    position: relative; z-index: 2;
+  }
+  .sr-stat {
+    background: rgba(245, 239, 226, 0.08);
+    border: 1px solid rgba(245, 239, 226, 0.15);
+    padding: 14px;
+    border-radius: 3px;
+  }
+  .sr-stat-num {
+    font-size: 20px; font-weight: 700;
+    color: var(--cinnabar-light);
+  }
+  .sr-stat-label {
+    font-size: 11px;
+    opacity: 0.6;
+    margin-top: 4px;
+    font-family: "Noto Sans SC", sans-serif;
+  }
+
+  /* ============== 小红书 ============== */
+  .xhs-intro {
+    background: var(--paper-card);
+    border: 1px solid rgba(71, 81, 88, 0.08);
+    border-radius: 3px;
+    padding: 36px 44px;
+    margin-bottom: 36px;
+    display: grid; grid-template-columns: 1fr auto;
+    align-items: center; gap: 40px;
+    position: relative;
+  }
+  .xhs-intro::before {
+    content: "";
+    position: absolute; top: 0; left: 0; bottom: 0; width: 3px;
+    background: var(--cinnabar);
+  }
+  .xhs-intro h3 {
+    font-size: 20px; font-weight: 700;
+    color: var(--ink);
+    margin-bottom: 8px;
+  }
+  .xhs-intro p {
+    color: var(--ink-sub);
+    font-size: 14px;
+    line-height: 1.9;
+    font-family: "Noto Sans SC", sans-serif;
+  }
+  .xhs-growth { display: flex; align-items: baseline; gap: 12px; }
+  .xhs-growth .from {
+    font-size: 26px; color: var(--ink-faded);
+    font-weight: 500;
+    text-decoration: line-through;
+  }
+  .xhs-growth .arrow { color: var(--ink-light); font-size: 22px; }
+  .xhs-growth .to {
+    font-size: 52px; font-weight: 900;
+    color: var(--cinnabar);
+  }
+  .xhs-growth .to-sub {
+    font-size: 13px; color: var(--ink-sub);
+    margin-left: 4px;
+    font-family: "Noto Sans SC", sans-serif;
+  }
+
+  .xhs-grid {
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 28px;
+  }
+  .xhs-card {
+    background: var(--paper-card);
+    border: 1px solid rgba(71, 81, 88, 0.08);
+    border-radius: 3px;
+    overflow: hidden;
+    transition: all 0.3s;
+  }
+  .xhs-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 32px rgba(71, 81, 88, 0.1);
+  }
+  .xhs-img {
+    width: 100%;
+    aspect-ratio: 4/5;
+    overflow: hidden;
+    background: var(--paper-dark);
+    cursor: zoom-in;
+  }
+  .xhs-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .xhs-info { padding: 22px; }
+  .xhs-title-row {
+    display: flex; gap: 10px; align-items: flex-start;
+    margin-bottom: 14px;
+  }
+  .xhs-badge {
+    background: var(--cinnabar);
+    color: var(--paper);
+    font-size: 11px; font-weight: 700;
+    padding: 2px 8px;
+    border-radius: 2px;
+    flex-shrink: 0;
+    margin-top: 3px;
+    font-family: "Noto Sans SC", sans-serif;
+  }
+  .xhs-title {
+    font-size: 15px; font-weight: 700;
+    color: var(--ink);
+    line-height: 1.5;
+  }
+  .xhs-data {
+    display: flex; gap: 20px;
+    padding-top: 14px;
+    border-top: 1px solid rgba(71, 81, 88, 0.07);
+  }
+  .xhs-data-item {
+    font-size: 13px;
+    color: var(--ink-faded);
+    font-family: "Noto Sans SC", sans-serif;
+  }
+  .xhs-data-item .num {
+    color: var(--ink); font-weight: 700;
+    font-size: 15px;
+  }
+
+  .xhs-method {
+    margin-top: 48px;
+    background:
+      radial-gradient(ellipse at 20% 80%, rgba(138,125,94,0.1), transparent 60%),
+      radial-gradient(ellipse at 80% 20%, rgba(184,85,66,0.05), transparent 55%),
+      linear-gradient(135deg, #475158, #2e373e);
+    color: var(--paper);
+    border-radius: 3px;
+    padding: 44px;
+    position: relative;
+    overflow: hidden;
+  }
+  .xhs-method::before {
+    content: "";
+    position: absolute; top: 0; left: 0; right: 0; height: 3px;
+    background: var(--cinnabar);
+  }
+  .xhs-method h3 {
+    font-size: 22px; font-weight: 700;
+    margin-bottom: 28px;
+    color: var(--paper);
+    letter-spacing: 2px;
+  }
+  .xhs-method h3 .accent { color: var(--cinnabar-light); }
+  .method-grid {
+    display: grid; grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+  }
+  .method-step {
+    border-left: 2px solid var(--cinnabar);
+    padding-left: 18px;
+  }
+  .method-step-no {
+    color: var(--cinnabar-light);
+    font-size: 12px; font-weight: 700;
+    letter-spacing: 2px;
+    font-family: "Noto Sans SC", sans-serif;
+  }
+  .method-step h4 {
+    color: var(--paper);
+    font-size: 17px; font-weight: 700;
+    margin: 6px 0 10px;
+    letter-spacing: 1px;
+  }
+  .method-step p {
+    color: rgba(245, 239, 226, 0.65);
+    font-size: 13px;
+    line-height: 1.9;
+    font-family: "Noto Sans SC", sans-serif;
+  }
+
+  /* ============== 公众号 ============== */
+  #wechat {
+    background:
+      linear-gradient(180deg, var(--paper-warm), var(--paper));
+  }
+  .wechat-grid {
+    display: grid; grid-template-columns: 1fr 320px;
+    gap: 36px; align-items: start;
+  }
+  .wechat-scroll-card {
+    background: var(--paper-card);
+    border: 1px solid rgba(71, 81, 88, 0.08);
+    border-radius: 3px;
+    padding: 28px;
+  }
+  .wechat-scroll-head {
+    display: flex; justify-content: space-between; align-items: center;
+    margin-bottom: 18px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid rgba(71, 81, 88, 0.07);
+  }
+  .wechat-scroll-title {
+    font-size: 14px; font-weight: 700;
+    color: var(--ink);
+  }
+  .wechat-scroll-title::before {
+    content: "▎";
+    color: var(--cinnabar);
+  }
+  .wechat-scroll-tag {
+    font-size: 12px;
+    background: var(--ink);
+    color: var(--paper);
+    padding: 3px 10px;
+    border-radius: 2px;
+    font-weight: 500;
+    font-family: "Noto Sans SC", sans-serif;
+  }
+  .wechat-imgs {
+    display: flex; gap: 14px;
+    overflow-x: auto;
+    padding: 8px 4px 14px;
+    margin: 0 -4px;
+    scroll-snap-type: x mandatory;
+  }
+  .wechat-imgs::-webkit-scrollbar { height: 5px; }
+  .wechat-imgs::-webkit-scrollbar-track { background: rgba(71,81,88,0.04); border-radius: 3px; }
+  .wechat-imgs::-webkit-scrollbar-thumb { background: rgba(71,81,88,0.2); border-radius: 3px; }
+  .wechat-imgs img {
+    flex: 0 0 200px;
+    height: 420px;
+    object-fit: cover;
+    object-position: top;
+    border-radius: 2px;
+    scroll-snap-align: start;
+    border: 1px solid rgba(71, 81, 88, 0.06);
+    cursor: zoom-in;
+    transition: opacity 0.2s;
+  }
+  .wechat-imgs img:hover { opacity: 0.85; }
+  .wechat-hint {
+    text-align: center; font-size: 12px;
+    color: var(--ink-faded);
+    margin-top: 4px;
+    font-family: "Noto Sans SC", sans-serif;
+  }
+  .wechat-hint .click-hint {
+    color: var(--cinnabar);
+    font-weight: 600;
+  }
+  .wechat-stats {
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+  .w-stat {
+    background: var(--paper-card);
+    border: 1px solid rgba(71, 81, 88, 0.08);
+    border-radius: 3px;
+    padding: 22px 16px;
+    text-align: center;
+    transition: all 0.25s;
+  }
+  .w-stat:hover {
+    border-color: var(--cinnabar);
+    transform: translateY(-2px);
+  }
+  .w-stat-num {
+    font-size: 30px; font-weight: 900;
+    color: var(--ink);
+  }
+  .w-stat-num small { font-size: 13px; opacity: 0.5; }
+  .w-stat-label {
+    font-size: 12px;
+    color: var(--ink-faded);
+    margin-top: 6px;
+    font-family: "Noto Sans SC", sans-serif;
+  }
+
+  /* ============== 社群销售 ============== */
+  #sales {
+    background:
+      radial-gradient(ellipse at 25% 70%, rgba(138,125,94,0.1), transparent 60%),
+      radial-gradient(ellipse at 75% 30%, rgba(184,85,66,0.04), transparent 55%),
+      linear-gradient(135deg, #475158, #2e373e);
+    color: var(--paper);
+  }
+  #sales .section-title { color: var(--paper); }
+  #sales .section-desc { color: rgba(245, 239, 226, 0.65); }
+  #sales .section-num { color: var(--cinnabar-light); }
+  .sales-hero {
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 48px; align-items: center;
+  }
+  .sales-num {
+    font-size: 88px;
+    font-weight: 900;
+    line-height: 1;
+    color: var(--cinnabar-light);
+    letter-spacing: 4px;
+  }
+  .sales-label {
+    font-size: 18px; font-weight: 700;
+    color: var(--paper);
+    margin-top: 14px;
+    letter-spacing: 2px;
+  }
+  .sales-desc {
+    color: rgba(245, 239, 226, 0.65);
+    font-size: 14px;
+    margin-top: 18px;
+    line-height: 2;
+    font-family: "Noto Sans SC", sans-serif;
+  }
+  .sales-cards {
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 14px;
+  }
+  .sales-card {
+    background: rgba(245, 239, 226, 0.05);
+    border: 1px solid rgba(245, 239, 226, 0.12);
+    border-radius: 3px;
+    padding: 22px;
+    transition: all 0.25s;
+  }
+  .sales-card:hover {
+    background: rgba(245, 239, 226, 0.08);
+    border-color: var(--cinnabar);
+  }
+  .sales-card-icon {
+    width: 38px; height: 38px;
+    background: rgba(184, 85, 66, 0.15);
+    color: var(--cinnabar-light);
+    border-radius: 3px;
+    display: flex; align-items: center; justify-content: center;
+    margin-bottom: 12px;
+    font-size: 19px;
+  }
+  .sales-card h4 {
+    color: var(--paper);
+    font-size: 15px;
+    margin-bottom: 6px;
+    letter-spacing: 1px;
+  }
+  .sales-card p {
+    color: rgba(245, 239, 226, 0.55);
+    font-size: 13px;
+    line-height: 1.7;
+    font-family: "Noto Sans SC", sans-serif;
+  }
+
+  /* ============== 书籍封面 ============== */
+  #cover {
+    background:
+      linear-gradient(180deg, var(--paper), var(--paper-warm));
+  }
+  .cover-wrap {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+  }
+  .cover-imgs {
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 36px;
+    max-width: 560px;
+    margin: 0 auto;
+    width: 100%;
+  }
+  .cover-img {
+    aspect-ratio: 3/4;
+    overflow: hidden;
+    border-radius: 2px;
+    box-shadow: 0 8px 28px rgba(71,81,88,0.15);
+    transition: transform 0.35s, box-shadow 0.35s;
+    position: relative;
+    background: var(--paper-card);
+    cursor: zoom-in;
+  }
+  .cover-img:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 40px rgba(71,81,88,0.22);
+  }
+  .cover-img img {
+    width: 100%; height: 100%;
+    object-fit: contain; display: block;
+  }
+  .cover-text {
+    max-width: 680px;
+    margin: 0 auto;
+    text-align: center;
+  }
+  .cover-text h3 {
+    font-size: 26px; font-weight: 700;
+    color: var(--ink);
+    margin-bottom: 16px;
+    letter-spacing: 2px;
+  }
+  .cover-text > p {
+    color: var(--ink-sub);
+    margin-bottom: 28px;
+    font-size: 14px;
+    line-height: 2;
+    font-family: "Noto Sans SC", sans-serif;
+  }
+  .cover-points {
+    list-style: none;
+    text-align: left;
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 0 28px;
+  }
+  .cover-points li {
+    display: flex; gap: 14px;
+    padding: 14px 0;
+    border-bottom: 1px solid rgba(71, 81, 88, 0.06);
+  }
+  .cover-points .dot {
+    flex-shrink: 0;
+    width: 8px; height: 8px;
+    background: var(--cinnabar);
+    border-radius: 50%;
+    margin-top: 8px;
+  }
+  .cover-points .txt strong {
+    color: var(--ink);
+    display: block;
+    font-size: 15px;
+    margin-bottom: 3px;
+    letter-spacing: 1px;
+  }
+  .cover-points .txt span {
+    color: var(--ink-faded);
+    font-size: 13px;
+    line-height: 1.8;
+    font-family: "Noto Sans SC", sans-serif;
+  }
+
+  /* ============== Footer ============== */
+  footer {
+    background:
+      radial-gradient(ellipse at 50% 40%, rgba(138,125,94,0.06), transparent 60%),
+      linear-gradient(135deg, #2e373e, #232a30);
+    color: rgba(245, 239, 226, 0.6);
+    padding: 64px 40px 36px;
+    text-align: center;
+  }
+  .footer-seal {
+    width: 44px; height: 44px;
+    margin: 0 auto 20px;
+    background: var(--cinnabar);
+    color: var(--paper);
+    font-size: 18px; font-weight: 700;
+    display: flex; align-items: center; justify-content: center;
+    border-radius: 4px;
+    transform: rotate(-3deg);
+  }
+  .footer-title {
+    font-size: 24px; font-weight: 700;
+    color: var(--paper);
+    margin-bottom: 10px;
+    letter-spacing: 4px;
+  }
+  .footer-sub {
+    color: rgba(245, 239, 226, 0.4);
+    font-size: 13px;
+    margin-bottom: 24px;
+    font-family: "Noto Sans SC", sans-serif;
+  }
+  .footer-contact {
+    display: inline-flex; gap: 16px; flex-wrap: wrap;
+    justify-content: center;
+    margin-bottom: 28px;
+  }
+  .footer-contact-item {
+    display: flex; align-items: center; gap: 6px;
+    color: rgba(245, 239, 226, 0.7);
+    font-size: 13px;
+    font-family: "Noto Sans SC", sans-serif;
+  }
+  .footer-contact-item .sep { color: var(--cinnabar); }
+  .footer-copy {
+    font-size: 12px;
+    color: rgba(245, 239, 226, 0.25);
+    margin-top: 24px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(245, 239, 226, 0.06);
+    font-family: "Noto Sans SC", sans-serif;
+  }
+
+  /* ============== 灯箱 ============== */
+  .lightbox {
+    position: fixed; inset: 0;
+    background: rgba(30, 30, 30, 0.92);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    display: none;
+    align-items: center; justify-content: center;
+    z-index: 9999;
+    cursor: zoom-out;
+    padding: 40px;
+  }
+  .lightbox.active { display: flex; }
+  .lightbox img {
+    max-width: 90vw; max-height: 90vh;
+    object-fit: contain;
+    border-radius: 4px;
+    box-shadow: 0 8px 60px rgba(0,0,0,0.5);
+  }
+  .lightbox-close {
+    position: absolute; top: 24px; right: 32px;
+    color: rgba(255,255,255,0.7);
+    font-size: 28px;
+    cursor: pointer;
+    line-height: 1;
+  }
+  .lightbox-hint {
+    position: absolute; bottom: 24px; left: 0; right: 0;
+    text-align: center;
+    color: rgba(255,255,255,0.4);
+    font-size: 13px;
+    font-family: "Noto Sans SC", sans-serif;
+  }
+
+  /* ============== 响应式 ============== */
+  @media (max-width: 960px) {
+    nav { position: static; }
+    .nav-inner { padding: 14px 20px; }
+    .nav-links { display: none; }
+    section { padding: 60px 20px; }
+    .hero { padding: 40px 20px; min-height: auto; }
+    .kpi-grid { grid-template-columns: repeat(2, 1fr); gap: 24px; }
+    .kpi-item { border-right: none; }
+    .strategy-card, .wechat-grid, .xhs-grid, .sales-hero, .xhs-intro {
+      grid-template-columns: 1fr; gap: 28px;
+    }
+    .strategy-left { padding: 28px 22px; border-right: none; border-bottom: 1px solid rgba(71,81,88,0.07); }
+    .strategy-right { padding: 28px 22px; }
+    .method-grid { grid-template-columns: 1fr; }
+    .sales-cards { grid-template-columns: 1fr; }
+    .xhs-intro { padding: 24px 22px; }
+    .sales-num { font-size: 56px; }
+    .cover-imgs { gap: 16px; }
+    .cover-points { grid-template-columns: 1fr; }
+    .wechat-imgs img { flex: 0 0 160px; height: 340px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ============== 导航 ============== -->
+<nav>
+  <div class="nav-inner">
+    <div class="nav-brand"><span class="seal">蕾</span>王蕾淇 · 作品集</div>
+    <div class="nav-links">
+      <a href="#strategy">营销策划</a>
+      <a href="#xhs">小红书</a>
+      <a href="#wechat">公众号</a>
+      <a href="#sales">社群销售</a>
+      <a href="#cover">封面设计</a>
+      <a href="#contact">联系</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ============== Hero ============== -->
+<section class="hero">
+  <div class="hero-bg">
+    <svg viewBox="0 0 1200 320" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <!-- 远山 -->
+      <path d="M0,280 Q150,180 300,220 T600,200 T900,240 T1200,210 L1200,320 L0,320 Z" fill="#475158" opacity="0.2"/>
+      <!-- 近山 -->
+      <path d="M0,260 Q200,200 400,230 T800,210 T1200,240 L1200,320 L0,320 Z" fill="#475158" opacity="0.35"/>
+      <!-- 山峰 -->
+      <path d="M80,210 L170,110 L260,210 Z" fill="#475158" opacity="0.1"/>
+      <path d="M200,220 L310,130 L420,220 Z" fill="#475158" opacity="0.15"/>
+      <path d="M820,210 L920,120 L1020,210 Z" fill="#475158" opacity="0.1"/>
+      <path d="M960,215 L1050,145 L1140,215 Z" fill="#475158" opacity="0.08"/>
+      <!-- 小船 -->
+      <g transform="translate(520, 195)">
+        <path d="M0,0 L44,0 L38,11 L6,11 Z" fill="#475158" opacity="0.3"/>
+        <line x1="22" y1="0" x2="22" y2="-22" stroke="#475158" stroke-width="1" opacity="0.2"/>
+        <path d="M22,-22 L36,-12 L22,-8 Z" fill="#475158" opacity="0.15"/>
+      </g>
+      <!-- 飞鸟 -->
+      <path d="M400,80 Q408,74 416,80 M418,76 Q424,71 430,76" stroke="#475158" stroke-width="1.2" fill="none" opacity="0.15"/>
+      <path d="M700,60 Q708,54 716,60 M718,56 Q724,51 730,56" stroke="#475158" stroke-width="1" fill="none" opacity="0.12"/>
+    </svg>
+  </div>
+  <div class="hero-mist"></div>
+  <div class="hero-inner">
+    <div class="hero-seal">蕾</div>
+    <div class="hero-eyebrow">市场营销作品集</div>
+    <h1>把每一份产出<br>做成<span class="accent">可被衡量的增长</span></h1>
+    <p class="hero-sub">
+      从 0 到 1 搭建小红书账号、操盘公众号长图文、跑通私域转化——<br>
+      擅长用<b>内容</b>做钩子、用<b>数据</b>做证据。
+    </p>
+  </div>
+</section>
+
+<!-- ============== 数据看板 ============== -->
+<div class="kpi">
+  <div class="kpi-grid">
+    <div class="kpi-item">
+      <div class="kpi-num">5.9<span class="suffix">w</span></div>
+      <div class="kpi-label">小红书粉丝（从 500 起）</div>
+    </div>
+    <div class="kpi-item">
+      <div class="kpi-num">No.1</div>
+      <div class="kpi-label">团队个人销售转介绍</div>
+    </div>
+    <div class="kpi-item">
+      <div class="kpi-num">2500<span class="suffix">+</span></div>
+      <div class="kpi-label">单篇稳定阅读量</div>
+    </div>
+    <div class="kpi-item">
+      <div class="kpi-num">10<span class="suffix">篇</span></div>
+      <div class="kpi-label">主笔公众号推文</div>
+    </div>
+  </div>
+</div>
+
+<!-- ============== 营销策划 ============== -->
+<section id="strategy">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-num">壹</div>
+      <h2 class="section-title">营销策划<span class="seal-dot"></span>渔舟渡</h2>
+      <p class="section-desc">
+        主导原创写作陪伴产品"渔舟渡"从 0 到 1 的策划与传播落地，
+        把抽象的"写作能力"包装成可被感知的"渡船人"陪伴体验。
+      </p>
+    </div>
+    <div class="strategy-card">
+      <div class="strategy-left">
+        <span class="strategy-label">策略 + 文案 + 传播</span>
+        <h3 class="strategy-title">渔舟渡</h3>
+        <p class="strategy-role">写作陪伴产品 · 独立负责人</p>
+        <p class="strategy-desc">
+          围绕高中生"考场作文拿不到高分"这一强痛点，从产品定位、卖点提炼、传播话术到首发预热完成全链路内容输出。
+        </p>
+        <ul class="strategy-list">
+          <li>将"批改/技巧"重塑为"渡船人"——撑伞、点灯、撑篙同行，建立情感锚点</li>
+          <li>用"千言万语千丝万缕、不知从何理起"等具体场景切入写作焦虑</li>
+          <li>主推"授人以渔"价值主张：形成思维远胜死记规则</li>
+          <li>"1月16日 正式启航"——借水墨意象+船票感完成冷启动仪式</li>
+        </ul>
+      </div>
+      <div class="strategy-right">
+        <div>
+          <div class="sr-eyebrow">「 渔 舟 渡 」</div>
+          <div class="sr-name">渔舟渡</div>
+          <div class="sr-sub">
+            一次深入的解惑<br>
+            写作陪伴产品 · 1.16 启航
+          </div>
+        </div>
+        <div class="sr-stats">
+          <div class="sr-stat">
+            <div class="sr-stat-num">168→68</div>
+            <div class="sr-stat-label">原价 → 新客体验价</div>
+          </div>
+          <div class="sr-stat">
+            <div class="sr-stat-num">1V1</div>
+            <div class="sr-stat-label">深度批改 + 复盘</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== 小红书 ============== -->
+<section id="xhs">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-num">貳</div>
+      <h2 class="section-title">小红书<span class="seal-dot"></span>从 0 到 5.9w</h2>
+      <p class="section-desc">
+        从 0 到 1 搭建品牌官方账号，独立策划标题、封面与正文，
+        围绕高中生"考场作文拿不到高分"痛点做出多篇万赞爆款。
+      </p>
+    </div>
+
+    <div class="xhs-intro">
+      <div>
+        <h3>我交出的增长曲线</h3>
+        <p>
+          16 个月实习期，独立运营品牌小红书账号。凭借精准的痛点切入 + 封面标题优化 + 稳定的高质量内容输出，把账号从 500 粉做到 5.9w，是品牌冷启动的核心贡献者。
+        </p>
+      </div>
+      <div class="xhs-growth">
+        <span class="from">500</span>
+        <span class="arrow">→</span>
+        <span>
+          <span class="to">5.9w</span>
+          <span class="to-sub">粉丝</span>
+        </span>
+      </div>
+    </div>
+
+    <div class="xhs-grid">
+      <div class="xhs-card">
+        <div class="xhs-img"><img src="images/xhs1.jpg" alt="小红书爆款1" class="zoomable"></div>
+        <div class="xhs-info">
+          <div class="xhs-title-row">
+            <span class="xhs-badge">爆款</span>
+            <div class="xhs-title">救命！她真的好会写</div>
+          </div>
+          <div class="xhs-data">
+            <div class="xhs-data-item">❤ <span class="num">2.4w</span></div>
+            <div class="xhs-data-item">⭐ <span class="num">1.2w</span></div>
+            <div class="xhs-data-item">💬 <span class="num">99+</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="xhs-card">
+        <div class="xhs-img"><img src="images/xhs2.jpg" alt="小红书爆款2" class="zoomable"></div>
+        <div class="xhs-info">
+          <div class="xhs-title-row">
+            <span class="xhs-badge">爆款</span>
+            <div class="xhs-title">不允许有高中生没读过这篇作文</div>
+          </div>
+          <div class="xhs-data">
+            <div class="xhs-data-item">❤ <span class="num">3w+</span></div>
+            <div class="xhs-data-item">⭐ <span class="num">1.2w</span></div>
+            <div class="xhs-data-item">💬 <span class="num">99</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="xhs-method">
+      <h3>爆款方法论 · <span class="accent">三步走</span></h3>
+      <div class="method-grid">
+        <div class="method-step">
+          <div class="method-step-no">STEP 01</div>
+          <h4>挖痛点</h4>
+          <p>锁定"高中生考场作文拿不到高分"这一刚性焦虑，写出"我也想写好但不知道从哪下笔"的情绪共振。</p>
+        </div>
+        <div class="method-step">
+          <div class="method-step-no">STEP 02</div>
+          <h4>造标题</h4>
+          <p>"救命！她真的好会写"、"不允许有高中生没读过这篇作文"——口语化+强情绪+代入感，3 秒抓注意力。</p>
+        </div>
+        <div class="method-step">
+          <div class="method-step-no">STEP 03</div>
+          <h4>做封面</h4>
+          <p>满分作文 + 大字"5字炸裂"批注 + 红圈高亮——视觉冲击+信息密度双拉满，封面即卖点。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== 公众号 ============== -->
+<section id="wechat">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-num">參</div>
+      <h2 class="section-title">公众号<span class="seal-dot"></span>独立内容产出</h2>
+      <p class="section-desc">
+        独立负责"渔馆文学"公众号内容撰写 + 视觉排版，
+        一篇商业推文读起来不像广告，更像一封写给写作者的信。
+      </p>
+    </div>
+    <div class="wechat-grid">
+      <div class="wechat-scroll-card">
+        <div class="wechat-scroll-head">
+          <div class="wechat-scroll-title">渔舟渡 · 首发推文</div>
+          <div class="wechat-scroll-tag">原创</div>
+        </div>
+        <div class="wechat-imgs">
+          <img src="images/wechat1.jpg" alt="公众号推文1" class="zoomable">
+          <img src="images/wechat2.jpg" alt="公众号推文2" class="zoomable">
+          <img src="images/wechat3.jpg" alt="公众号推文3" class="zoomable">
+          <img src="images/wechat4.jpg" alt="公众号推文4" class="zoomable">
+        </div>
+        <p class="wechat-hint">← 左右滑动浏览 · <span class="click-hint">点击图片可查看完整大图</span> →</p>
+      </div>
+      <div class="wechat-stats">
+        <div class="w-stat">
+          <div class="w-stat-num">10<small>篇</small></div>
+          <div class="w-stat-label">主笔长图文</div>
+        </div>
+        <div class="w-stat">
+          <div class="w-stat-num">100<small>%</small></div>
+          <div class="w-stat-label">原创内容</div>
+        </div>
+        <div class="w-stat">
+          <div class="w-stat-num">2500<small>+</small></div>
+          <div class="w-stat-label">稳定阅读</div>
+        </div>
+        <div class="w-stat">
+          <div class="w-stat-num">7<small>屏</small></div>
+          <div class="w-stat-label">单篇长图视觉</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== 社群销售 ============== -->
+<section id="sales">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-num">肆</div>
+      <h2 class="section-title">用户增长<span class="seal-dot"></span>私域销售</h2>
+      <p class="section-desc">
+        负责高校渠道拓展及私域用户运营，通过用户分层运营及精准营销提升转化率，
+        实现团队个人销售转介绍 No.1。
+      </p>
+    </div>
+    <div class="sales-hero">
+      <div>
+        <div class="sales-num">No.1</div>
+        <div class="sales-label">团队个人销售转介绍</div>
+        <p class="sales-desc">
+          通过校园用户社群 + 用户分层 + 精准营销的组合拳，
+          成功沉淀集体订单并持续提升用户复购率。
+          这份成绩单直接验证了对"内容→信任→转化"链条的把控能力。
+        </p>
+      </div>
+      <div class="sales-cards">
+        <div class="sales-card">
+          <div class="sales-card-icon">🎓</div>
+          <h4>校园渠道拓展</h4>
+          <p>独立开拓高校渠道，沉淀私域用户池</p>
+        </div>
+        <div class="sales-card">
+          <div class="sales-card-icon">📊</div>
+          <h4>用户分层运营</h4>
+          <p>新客/老客/活跃用户差异化触达</p>
+        </div>
+        <div class="sales-card">
+          <div class="sales-card-icon">🔁</div>
+          <h4>复购率提升</h4>
+          <p>用内容+服务把首单用户沉淀为长期客户</p>
+        </div>
+        <div class="sales-card">
+          <div class="sales-card-icon">🤝</div>
+          <h4>转介绍裂变</h4>
+          <p>老带新机制跑通，达成团队 No.1</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== 书籍封面 ============== -->
+<section id="cover">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-num">伍</div>
+      <h2 class="section-title">书籍封面<span class="seal-dot"></span>设计</h2>
+      <p class="section-desc">
+        参与市场调研及用户需求分析，独立完成品牌书籍封面设计，
+        从选题定位到视觉呈现全程把控。
+      </p>
+    </div>
+    <div class="cover-wrap">
+      <div class="cover-imgs">
+        <div class="cover-img">
+          <img src="images/cover5.jpg" alt="书籍封面 · 作品一" class="zoomable">
+        </div>
+        <div class="cover-img">
+          <img src="images/cover6.jpg" alt="书籍封面 · 作品二" class="zoomable">
+        </div>
+      </div>
+      <div class="cover-text">
+        <h3>从选题到封面</h3>
+        <p>
+          围绕品牌定位与目标读者画像，独立完成书籍封面的选题策划、视觉设计与排版落地，确保每一本书的封面既能传递内容气质，又能在货架和社交场景中抓住注意力。
+        </p>
+        <ul class="cover-points">
+          <li>
+            <div class="dot"></div>
+            <div class="txt">
+              <strong>选题定位</strong>
+              <span>分析目标读者需求与市场竞争格局，确定书籍选题方向与核心卖点</span>
+            </div>
+          </li>
+          <li>
+            <div class="dot"></div>
+            <div class="txt">
+              <strong>视觉设计</strong>
+              <span>从字体选择、色彩搭配到画面构图，独立完成封面视觉方案</span>
+            </div>
+          </li>
+          <li>
+            <div class="dot"></div>
+            <div class="txt">
+              <strong>排版落地</strong>
+              <span>把控印刷质感与细节，确保线上展示与实体书效果一致</span>
+            </div>
+          </li>
+          <li>
+            <div class="dot"></div>
+            <div class="txt">
+              <strong>延展物料</strong>
+              <span>配合封面主视觉，延展书签、推文长图等配套物料保持统一</span>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== Footer ============== -->
+<footer id="contact">
+  <div class="footer-seal">蕾</div>
+  <div class="footer-title">感谢你看到这里</div>
+  <p class="footer-sub">如果你对我的经历感兴趣，欢迎随时联系</p>
+  <div class="footer-contact">
+    <div class="footer-contact-item">15802096203 <span class="sep">·</span> 1240016414@qq.com</div>
+  </div>
+  <div class="footer-copy">
+    © 2026 王蕾淇 · Marketing Portfolio
+  </div>
+</footer>
+
+<!-- ============== 灯箱 ============== -->
+<div class="lightbox" id="lightbox">
+  <span class="lightbox-close" id="lightbox-close">&times;</span>
+  <img src="" alt="大图预览" id="lightbox-img">
+  <div class="lightbox-hint">点击任意处关闭 · 滚轮缩放</div>
+</div>
+
+<script>
+  // 滚动渐入
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.style.opacity = '1';
+        entry.target.style.transform = 'translateY(0)';
+      }
+    });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('section .container > *, .kpi-item, .xhs-card, .w-stat, .cover-img, .cover-text').forEach(el => {
+    el.style.opacity = '0';
+    el.style.transform = 'translateY(20px)';
+    el.style.transition = 'opacity 0.7s ease, transform 0.7s ease';
+    observer.observe(el);
+  });
+
+  // 灯箱
+  const lightbox = document.getElementById('lightbox');
+  const lightboxImg = document.getElementById('lightbox-img');
+  const lightboxClose = document.getElementById('lightbox-close');
+
+  document.querySelectorAll('.zoomable').forEach(img => {
+    img.addEventListener('click', (e) => {
+      e.stopPropagation();
+      lightboxImg.src = img.src;
+      lightbox.classList.add('active');
+      document.body.style.overflow = 'hidden';
+    });
+  });
+
+  function closeLightbox() {
+    lightbox.classList.remove('active');
+    document.body.style.overflow = '';
+  }
+  lightbox.addEventListener('click', closeLightbox);
+  lightboxClose.addEventListener('click', closeLightbox);
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') closeLightbox();
+  });
+</script>
+
+</body>
+</html>
